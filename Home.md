@@ -1,5 +1,7 @@
+### Into
 Hi! My name is Yura Kovalik and this wiki devoted to my graduation project.
 
+### Info
 Main function of app what developed within that project is automated creation of infographics interactive user interface. Program uses OS-events monitoring.
 
 ### General algorithm 

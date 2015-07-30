@@ -12,5 +12,5 @@ Main function of app what developed within that project is automated creation of
 * output graphics on the screen.
 
 ### Instruction
-1. [Instruction for Record](https://github.com/ju7t4fun/graduation-work/wiki/review-instruction)
+1. [Instruction for Record](https://github.com/ju7t4fun/graduation-work/wiki/reсord-instruction)
 1. [Instruction for Review ](https://github.com/ju7t4fun/graduation-work/wiki/review-instruction)
